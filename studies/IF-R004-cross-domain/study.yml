@@ -2,8 +2,8 @@ id: IF-R004
 slug: cross-domain
 title: Historically Blind Cross-Domain Generalization and Mechanism Selection
 kind: retrospective-within-case-comparative-study-with-prospective-validation
-status: method-design
-public_state: metadata-and-methods-only
+status: abandoned
+public_state: cancelled
 created: null
 question: Do supported mechanisms preserve useful roles across materially different concept-aware, research-unaware application environments, and what boundary conditions limit those claims?
 parents:

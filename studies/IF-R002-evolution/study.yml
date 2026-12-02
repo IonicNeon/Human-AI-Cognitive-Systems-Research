@@ -2,8 +2,8 @@ id: IF-R002
 slug: evolution
 title: Longitudinal Capability Evolution and Selection Pressures
 kind: longitudinal-observational-study
-status: corpus-and-adjudication-in-progress
-public_state: metadata-and-methods-only
+status: abandoned
+public_state: cancelled
 created: null
 question: How does the architecture evolve, and what pressures precede structural adaptation?
 parents:

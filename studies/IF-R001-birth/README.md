@@ -1,12 +1,8 @@
-# IF-R001 — Birth and Emergence
+# IF-R001 — Birth and Emergence of Idea-Foundry
 
-**Status:** internal-review  
-**Public state:** metadata-and-methods-only
+**Status:** abandoned  
+**Public state:** cancelled
 
-## Question
+Cancelled 2026-12-01 by owner decision (terminated, not deferred). Former methods content was removed from the current tree; Git history is unchanged.
 
-How did the system emerge from concept into a governed operational architecture?
-
-## Current public position
-
-Root object for the current research lineage. Historical conclusions remain bounded by corpus completeness, corroboration, methods review, and public-safe derivation.
+This identifier is kept so that the lineage of other studies stays valid. No paper, manuscript or replacement output will be produced.

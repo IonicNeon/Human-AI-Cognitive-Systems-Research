@@ -80,9 +80,6 @@ The manuscript is a view over governed research state, not the source of truth.
 The repository includes more than metadata scaffolding. Current public method artifacts include:
 
 - governed research-production / “Paper Factory” workflow under `methods/common-protocols/`;
-- IF-R002 longitudinal event-adjudication and anti-hindsight rules;
-- IF-R003 experiment-freeze, historical replay, future Replay Bundle, hidden-key schema, run/battery templates, scoring code, and longitudinal run-comparison code;
-- IF-R004 prospective cross-domain generalization threshold, public matrix schema, and deterministic threshold evaluator;
 - IF-R005 project-outcome and goal-actualization coding design;
 - IF-R006 comparative inception/path-dependence and lineage-drift program design;
 - IF-R009 conceptual-lineage evidence coding and anti-hindsight method.
@@ -94,6 +91,8 @@ These are methods and research infrastructure, not positive empirical results.
 `AGENTS.md` defines the operating rules for AI/code agents working in this public research repository. It inherits the same public/private firewall, stable research identity, evidence-state, amendment, and lineage requirements used by human contributors.
 
 ## Current state
+
+**2026-12-01: IF-R001–IF-R004 (the four-paper sequence) are cancelled by owner decision, not deferred.** Their study folders remain only as identifier stubs so other studies' lineage stays valid. Statements below about those studies or their publication order are historical.
 
 The public registry defines `IF-R001` through `IF-R011`. Their presence here does not imply completed data collection, validated results, peer review, or publication.
 
