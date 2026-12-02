@@ -30,7 +30,4 @@ jobs:
       - name: Compile released Python analysis code
         run: |
           python -m py_compile \
-            studies/IF-R003-effectiveness/analysis/score_context_recovery.py \
-            studies/IF-R003-effectiveness/analysis/compare_context_runs.py \
-            studies/IF-R004-cross-domain/analysis/evaluate_generalization.py \
             methods/reproducibility/validate_research_structure.py

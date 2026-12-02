@@ -1,5 +1,5 @@
 registry_version: 0.1
-updated: '2026-08-26'
+updated: '2026-12-02'
 identity_rule: stable_research_ids_independent_of_publication_number
 public_registry: true
 research_objects:
@@ -7,16 +7,16 @@ research_objects:
   slug: birth
   title: Birth and Emergence of Idea-Foundry
   kind: longitudinal-historical-case-study
-  status: internal-review
-  public_state: metadata-and-methods-only
+  status: abandoned
+  public_state: cancelled
   question: How did the system emerge from concept into a governed operational architecture?
   parents: []
 - id: IF-R002
   slug: evolution
   title: Longitudinal Capability Evolution and Selection Pressures
   kind: longitudinal-observational-study
-  status: corpus-and-adjudication-in-progress
-  public_state: metadata-and-methods-only
+  status: abandoned
+  public_state: cancelled
   question: How does the architecture evolve, and what pressures precede structural adaptation?
   parents:
   - id: IF-R001
@@ -25,8 +25,8 @@ research_objects:
   slug: effectiveness
   title: Historically Blind Effectiveness, Replay, and Mechanism Ablation
   kind: retrospective-within-case-replay-ablation-with-prospective-validation
-  status: prespecification-in-progress
-  public_state: methods-only
+  status: abandoned
+  public_state: cancelled
   question: Do candidate mechanisms improve measurable knowledge-work outcomes when replayed or ablated against concept-aware, research-unaware historical task episodes, with later prospective validation kept separate?
   parents:
   - id: IF-R001
@@ -37,8 +37,8 @@ research_objects:
   slug: cross-domain
   title: Historically Blind Cross-Domain Generalization and Mechanism Selection
   kind: retrospective-within-case-comparative-study-with-prospective-validation
-  status: method-design
-  public_state: metadata-and-methods-only
+  status: abandoned
+  public_state: cancelled
   question: Do supported mechanisms preserve useful roles across materially different concept-aware, research-unaware application environments, and what boundary conditions limit those claims?
   parents:
   - id: IF-R003
